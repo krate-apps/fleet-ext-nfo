@@ -1,0 +1,15 @@
+{
+  "actions.view-nfo.label": "Voir le NFO",
+  "forms.nfo-settings.description": "Adjust NFO — scan limits — essentials first, extras under Plus d’options.",
+  "forms.nfo-settings.fields.maxDepth.label": "Profondeur de scan max",
+  "forms.nfo-settings.fields.maxFiles.label": "Max NFO fichiers to list",
+  "forms.nfo-settings.title": "NFO — limites de scan",
+  "forms.nfo-view.description": "Trouve et affiche le texte NFO fourni avec une release.",
+  "forms.nfo-view.fields.hash.label": "Hash du torrent",
+  "forms.nfo-view.fields.hash.placeholder": "infohash…",
+  "forms.nfo-view.fields.path.label": "Absolute .NFO chemin (optionnel if hash set)",
+  "forms.nfo-view.fields.path.placeholder": "/data/downloads",
+  "forms.nfo-view.title": "Trouver / afficher le NFO",
+  "pages.nfo.title": "NFO",
+  "panels.nfo.title": "NFO"
+}

@@ -1,17 +1,17 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.nfo",
   "pages": [
     {
       "id": "nfo",
-      "title": "NFO",
+      "title": "pages.nfo.title",
       "route": "/ext/org.fleet.nfo/nfo"
     }
   ],
   "actions": [
     {
       "id": "view-nfo",
-      "label": "View NFO",
+      "label": "actions.view-nfo.label",
       "target": "selection",
       "primary": true
     }
@@ -19,49 +19,49 @@
   "panels": [
     {
       "id": "nfo",
-      "title": "NFO",
+      "title": "panels.nfo.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "nfo-settings",
-      "title": "NFO — scan limits",
+      "title": "forms.nfo-settings.title",
       "fields": [
         {
           "name": "maxDepth",
-          "label": "Max scan depth",
+          "label": "forms.nfo-settings.fields.maxDepth.label",
           "kind": "number",
           "required": true
         },
         {
           "name": "maxFiles",
-          "label": "Max NFO files to list",
+          "label": "forms.nfo-settings.fields.maxFiles.label",
           "kind": "number",
           "required": true,
           "advanced": true
         }
       ],
-      "description": "Adjust NFO — scan limits — essentials first, extras under More options."
+      "description": "forms.nfo-settings.description"
     },
     {
       "id": "nfo-view",
-      "title": "Find / view NFO",
+      "title": "forms.nfo-view.title",
       "fields": [
         {
           "name": "hash",
-          "label": "Torrent hash",
+          "label": "forms.nfo-view.fields.hash.label",
           "kind": "text",
-          "placeholder": "infohash…"
+          "placeholder": "forms.nfo-view.fields.hash.placeholder"
         },
         {
           "name": "path",
-          "label": "Absolute .nfo path (optional if hash set)",
+          "label": "forms.nfo-view.fields.path.label",
           "kind": "text",
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.nfo-view.fields.path.placeholder"
         }
       ],
-      "description": "Find and display NFO text bundled with a release."
+      "description": "forms.nfo-view.description"
     }
   ]
 }

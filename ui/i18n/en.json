@@ -1,0 +1,15 @@
+{
+  "actions.view-nfo.label": "View NFO",
+  "forms.nfo-settings.description": "Adjust NFO — scan limits — essentials first, extras under More options.",
+  "forms.nfo-settings.fields.maxDepth.label": "Max scan depth",
+  "forms.nfo-settings.fields.maxFiles.label": "Max NFO files to list",
+  "forms.nfo-settings.title": "NFO — scan limits",
+  "forms.nfo-view.description": "Find and display NFO text bundled with a release.",
+  "forms.nfo-view.fields.hash.label": "Torrent hash",
+  "forms.nfo-view.fields.hash.placeholder": "infohash…",
+  "forms.nfo-view.fields.path.label": "Absolute .nfo path (optional if hash set)",
+  "forms.nfo-view.fields.path.placeholder": "/data/downloads",
+  "forms.nfo-view.title": "Find / view NFO",
+  "pages.nfo.title": "NFO",
+  "panels.nfo.title": "NFO"
+}
